@@ -29,7 +29,7 @@
 # not this pair's baseline.
 set -u
 
-REPO=/Volumes/Store/Developer/AER/llm/local-ai-benchmarks
+REPO="$(CDPATH= cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd -P)" || exit 1
 HOSTPORT="${SPARK_HOST:-10.0.0.21:8000}"
 MODEL=Qwen/Qwen3.8-Flash-Next
 KEY=q38flash

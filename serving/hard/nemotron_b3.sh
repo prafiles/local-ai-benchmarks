@@ -20,7 +20,7 @@
 # reaches b3, and run b3 here with retries 0 and everything else identical.
 set -u
 
-REPO=/Volumes/Store/Developer/AER/llm/local-ai-benchmarks
+REPO="$(CDPATH= cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd -P)" || exit 1
 MODEL=nvidia-nemotron-3.5-lightning-30b-a3b
 KEY=nemotron
 CTX=40960

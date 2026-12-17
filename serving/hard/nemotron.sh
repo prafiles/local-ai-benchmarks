@@ -19,7 +19,7 @@
 # the ON arm sends nothing. See results/mac/chosen_nemotron.json.
 set -u
 
-REPO=/Volumes/Store/Developer/AER/llm/local-ai-benchmarks
+REPO="$(CDPATH= cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd -P)" || exit 1
 MODEL=nvidia-nemotron-3.5-lightning-30b-a3b
 KEY=nemotron
 CTX=40960          # every other GGUF run on this tier used 40960; GGUF honours
