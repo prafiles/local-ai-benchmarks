@@ -22,8 +22,9 @@ import os
 import subprocess
 import sys
 import urllib.request
+from pathlib import Path
 
-REPO = "/Volumes/Store/Developer/AER/llm/local-ai-benchmarks"
+REPO = str(Path(__file__).resolve().parents[2])
 sys.path.insert(0, REPO + "/harness")
 import b3  # noqa: E402
 
